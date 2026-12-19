@@ -1,0 +1,17 @@
+BOISSON STOCK PRO — Projet Android
+
+Ce projet enveloppe l'application web locale dans une application Android WebView.
+Les données de gestion sont enregistrées localement dans le stockage du WebView sur le téléphone.
+
+COMPILATION SANS ANDROID STUDIO (avec GitHub Actions)
+1. Créez un compte GitHub si vous n'en avez pas : https://github.com
+2. Créez un nouveau dépôt (repository) nommé boisson-stock-pro.
+3. Téléversez tous les fichiers et dossiers de cette archive dans le dépôt.
+4. Ouvrez l'onglet Actions du dépôt.
+5. Choisissez « Construire BOISSON STOCK PRO APK », puis « Run workflow ».
+6. Attendez que le travail se termine avec une coche verte.
+7. Ouvrez le travail terminé et téléchargez l'élément « BOISSON-STOCK-PRO-APK » dans Artifacts.
+8. Décompressez l'archive téléchargée sur le téléphone, puis ouvrez app-debug.apk pour l'installer.
+
+Important : GitHub doit être autorisé à exécuter les workflows Actions. Android peut demander d'autoriser l'installation depuis la source utilisée.
+L'APK debug est destiné à l'installation personnelle et aux essais. Pour une diffusion publique, il faudra créer une version signée avec une clé privée conservée en sécurité.
